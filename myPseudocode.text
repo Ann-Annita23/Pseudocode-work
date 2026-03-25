@@ -1,0 +1,36 @@
+Lab: Algorithms
+
+1. START (the System)
+
+2.      INITIALIZE AmountSaved to 0
+
+3.      INPUT UserID
+
+4.      IF user's account is not active
+              CREATE a new savings account
+              RETURN "Account has been created!"
+        ELSE:
+             RETRIEVE account details from the User details Database
+
+5.      IF a goal does NOT exist
+            INPUT goalName, Target Amount and Target Date
+            STORE goal Information in the goal database
+             ELSE:
+             RETRIEVE Target Amount and current savings from the goal database
+
+6.       IF current savings is greater than or equal to Target Amount
+            RETURN "Your goal has been acieved, congratulations!"
+            END the Program  
+
+7.      IF the Deadline is in one week
+            COMPOSE and SEND notification: "Your Deadline is near...Save up!!!"
+            END the Program
+
+8.      IF the user wants to add money
+            INPUT Deposit amount
+            UPDATE current savings = current savings + Deposit amount
+            STORE NEW BALANCE IN goal database
+            GO BACK to step 5 to re-check progress
+
+
+
